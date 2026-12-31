@@ -1,4 +1,3 @@
-// components/site-header.tsx
 import Link from 'next/link'
 import { createClient } from '@/lib/supabase/server'
 import { Button } from '../components/ui/button'
@@ -38,6 +37,12 @@ export async function SiteHeader() {
                                 className="text-muted-foreground transition-colors hover:text-foreground"
                             >
                                 Articles
+                            </Link>
+                            <Link
+                                href="/profil"
+                                className="text-muted-foreground transition-colors hover:text-foreground"
+                            >
+                                Profil
                             </Link>
                             <Link
                                 href="/dashboard"

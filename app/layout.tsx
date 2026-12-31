@@ -1,4 +1,3 @@
-
 import type { ReactNode } from 'react'
 import { ThemeProvider } from '@/app/components/theme-provider'
 import { SiteHeader } from '../app/components/Site_Header'
